@@ -1,0 +1,2 @@
+futu-api>=10.10.7008
+websocket-client>=1.8.0

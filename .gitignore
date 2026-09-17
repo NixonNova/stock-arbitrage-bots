@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.tmp/
+tmp/
+.env
+*.log
+package-lock.json
+node_modules/
